@@ -219,3 +219,7 @@ a.thumb { text-decoration: none; }
 .btn.gps { width: 100%; padding: 11px 12px; text-align: left; background: var(--bg); border: 1.5px solid var(--border); }
 .turnstile:not(:empty) { margin: 4px 0 14px; min-height: 65px; }
 .flag { color: var(--tindakan); font-weight: 700; }
+
+/* logo peta Melaka di header */
+.logo-map { flex: none; height: 40px; width: auto; display: block; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .35)); }
+@media (min-width: 600px) { .logo-map { height: 46px; } }
